@@ -2,9 +2,9 @@ The sensor node will report to the URL set in environment variable BACKEND_URL/p
 
 ```json
 {
-    count:z, 
-    time:(RFC3339 time), 
-    node_id:UUID
+    "count":   z, 
+    "time":    (RFC3339 time), 
+    "node_id": UUID
 }
 ```
 
