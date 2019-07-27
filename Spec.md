@@ -9,3 +9,5 @@ The sensor node will report to the URL set in environment variable BACKEND_URL/p
 ```
 
 A GET request to `http://.../poll` will also immediately return this information.
+
+NODE_ID should also be set
